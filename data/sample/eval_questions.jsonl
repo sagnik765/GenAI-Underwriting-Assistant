@@ -1,0 +1,15 @@
+{"question": "What is the minimum age for a named insured on a personal auto policy?", "expected_clause_ids": ["AUTO-1.1"]}
+{"question": "Is ridesharing use covered under a standard personal auto policy?", "expected_clause_ids": ["AUTO-1.3"]}
+{"question": "When is a physical inspection required for an older vehicle?", "expected_clause_ids": ["AUTO-1.4"]}
+{"question": "What are the mandatory decline triggers for auto applications?", "expected_clause_ids": ["AUTO-3.1"]}
+{"question": "What are the minimum liability limits for personal auto?", "expected_clause_ids": ["AUTO-4.1"]}
+{"question": "What deductible options are available for comprehensive and collision coverage?", "expected_clause_ids": ["AUTO-4.2"]}
+{"question": "When is a 4-point inspection required for a commercial building?", "expected_clause_ids": ["PROP-1.1"]}
+{"question": "How long can a commercial building sit vacant before it's outside appetite?", "expected_clause_ids": ["PROP-1.3"]}
+{"question": "What is the standard coinsurance requirement on commercial property?", "expected_clause_ids": ["PROP-2.1"]}
+{"question": "What is required before binding property coverage in a flood zone?", "expected_clause_ids": ["PROP-3.1"]}
+{"question": "What is the standard general liability per-occurrence limit?", "expected_clause_ids": ["GL-2.1"]}
+{"question": "Are claims involving sexual misconduct allegations eligible for general liability coverage?", "expected_clause_ids": ["GL-3.2"]}
+{"question": "Is cyber liability automatically included in a standard general liability policy?", "expected_clause_ids": ["GL-4.4"]}
+{"question": "Which industries are outside appetite company-wide?", "expected_clause_ids": ["APPETITE-2.1"]}
+{"question": "Is communicable disease covered under the property or liability forms?", "expected_clause_ids": ["EXCL-1.1"]}

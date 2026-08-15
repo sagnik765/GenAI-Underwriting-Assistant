@@ -1,0 +1,29 @@
+data:
+  guidelines_dir: data/guidelines
+  eval_path: data/sample/eval_questions.jsonl
+retrieval:
+  vectorizer: tfidf
+  max_features: 8000
+  top_k: 4
+  min_score: 0.05
+agents:
+  decline_signal_phrases:
+    - mandatory decline
+    - decline coverage
+    - not eligible
+  referral_signal_phrases:
+    - mandatory referral
+    - refer to
+    - requires underwriting manager
+    - underwriting manager referral
+  exclusion_signal_phrases:
+    - exclude
+    - excluded
+    - outside appetite
+    - not available
+  genai_disclaimer: >-
+    Model-generated summary for underwriter review only; not a binding coverage
+    or eligibility decision. Verify every citation against the source clause.
+  genai_enabled: false
+  genai_provider: openai
+  genai_model: gpt-5.2
